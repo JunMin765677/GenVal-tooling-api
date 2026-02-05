@@ -2,6 +2,7 @@ libops
 npm run start:dev
 
 localhost:3000/ui
+http://192.168.130.92:3000/ui
 
 > /gen 取得 runId
 RUNID=$(curl -s http://localhost:3000/gen \
