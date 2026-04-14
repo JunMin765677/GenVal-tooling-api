@@ -4,6 +4,7 @@ import { GenService } from './gen.service';
 
 @Module({
   controllers: [GenController],
-  providers: [GenService]
+  providers: [GenService],
+  exports: [GenService],
 })
 export class GenModule {}

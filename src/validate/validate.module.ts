@@ -7,5 +7,6 @@ import { RunsModule } from '../runs/runs.module';
   imports: [RunsModule],
   controllers: [ValidateController],
   providers: [ValidateService],
+  exports: [ValidateService],
 })
 export class ValidateModule {}
